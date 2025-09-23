@@ -40,7 +40,6 @@ void CGame::LoadImages(){
   m_pRenderer->BeginResourceUpload(); //Start loading resources
 
   m_pRenderer->Load(eSprite::Background, "background"); 
-  m_pRenderer->Load(eSprite::TextWheel,  "textwheel"); 
   m_pRenderer->Load(eSprite::Ship, "ship");
   m_pRenderer->EndResourceUpload(); //End loading resources
 } //LoadImages
